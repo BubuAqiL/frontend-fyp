@@ -5,6 +5,7 @@ import App from "./App.jsx";
 import "./index.css";
 
 axios.defaults.baseURL = import.meta.env.VITE_API_URL || "";
+axios.defaults.headers.common["ngrok-skip-browser-warning"] = "true";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
